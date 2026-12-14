@@ -103,6 +103,21 @@ const KURDISH_MONTHS = {
   }
 } as const;
 
+/**
+ * Gregorian date with Bashur month names, as seen in the given time zone.
+ * Used for Bashur, Bakur and Rojava.
+ */
+export function formatRegionDate(date: Date, locale: string, timeZone: string): string {
+  const local = new Date(date.toLocaleString('en-US', { timeZone }));
+  const day = local.getDate();
+  const month = local.getMonth();
+  const year = local.getFullYear();
+
+  return locale === 'ku'
+    ? `${day}ی ${KURDISH_MONTHS.ku.bashur[month]}ی ${year}`
+    : `${day} ${KURDISH_MONTHS.en.bashur[month]} ${year}`;
+}
+
 // Add Persian month names
 const PERSIAN_MONTHS = {
   fa: [
