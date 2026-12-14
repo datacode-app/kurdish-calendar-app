@@ -10,8 +10,8 @@ export default createMiddleware({
 
 export const config = {
   matcher: [
-    // Match all pathnames except for
-    // - /api, /_next, /_vercel, /static, /public, /favicon, /data, service workers, and static metadata
-    '/((?!api|_next|_vercel|static|public|favicon|data|sw\\.js|workbox-|site\\.webmanifest|robots\\.txt).*)'
+    // Skip /api, Next internals and every path with a file extension
+    // (public files, service worker, sitemap.xml, robots.txt).
+    '/((?!api|_next|_vercel|.*\\..*).*)'
   ]
-}; 
+};

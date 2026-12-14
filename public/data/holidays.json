@@ -3012,6 +3012,831 @@
           "fa": ""
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "isHoliday": true,
+      "event": {
+        "en": "New Year's Day",
+        "ku": "ڕۆژی سەری ساڵی نوێ",
+        "ar": "رأس السنة الميلادية",
+        "fa": "روز سال نو"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "isHoliday": false,
+      "event": {
+        "en": "Establishment of Republic of Mahabad Day",
+        "ku": "ڕۆژی دامەزراندنی کۆماری مەهاباد",
+        "ar": "يوم تأسيس جمهورية مهاباد",
+        "fa": "روز تأسیس جمهوری مهاباد"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "isHoliday": false,
+      "event": {
+        "en": "Erbil Deadly Twin Terrorist Attacks Commemoration",
+        "ku": "دو هێرشی ترۆریستی مرگبار لە هەولێر",
+        "ar": "إحياء ذكرى الهجمات الإرهابية المزدوجة في أربيل",
+        "fa": "یادبود حملات تروریستی دوگانه مرگبار در اربیل"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-02-25",
+      "isHoliday": false,
+      "event": {
+        "en": "Turkmen's Journalism Day",
+        "ku": "ڕۆژی ڕۆژنامەوانیی تورکمن",
+        "ar": "يوم الصحافة التركمانية",
+        "fa": "روز روزنامه‌نگاری ترکمن"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-01",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Mustafa Barzani's Death",
+        "ku": "بەیادگێڕانی ڕەحلتی مستەفا بارزانی",
+        "ar": "إحياء ذكرى رحيل مصطفى بارزاني",
+        "fa": "یادبود رحلت مصطفی بارزانی"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-05",
+      "isHoliday": true,
+      "event": {
+        "en": "Uprising Day (against Saddam Hussein's regime)",
+        "ku": "ڕۆژی ڕاپەڕین (دژی ڕژێمی سەدام حوسێن)",
+        "ar": "يوم الانتفاضة (ضد نظام صدام حسين)",
+        "fa": "روز قیام (علیه رژیم صدام حسین)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-07",
+      "isHoliday": false,
+      "event": {
+        "en": "Liberation of Slemani City",
+        "ku": "ڕزگارکردنی شارەکەی سلێمانی",
+        "ar": "تحرير مدينة السليمانية",
+        "fa": "آزادسازی شهر سلیمانی"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-08",
+      "isHoliday": false,
+      "event": {
+        "en": "International Women's Day",
+        "ku": "ڕۆژی نێودەوڵەتی ژنان",
+        "ar": "يوم المرأة العالمي",
+        "fa": "روز جهانی زنان"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-10",
+      "isHoliday": false,
+      "event": {
+        "en": "National Kurdish Clothing Day",
+        "ku": "ڕۆژی نیشتمانی جلوبەرگی کوردی",
+        "ar": "اليوم الوطني للزي الكردي",
+        "fa": "روز جهانی پوشش کردی"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-11",
+      "isHoliday": true,
+      "event": {
+        "en": "Anniversary of 11 March Agreement (1970)",
+        "ku": "ساڵیادی ڕێکەوتننامەی ١١ ی ئازار (١٩٧٠)",
+        "ar": "ذكرى اتفاقية 11 آذار (1970)",
+        "fa": "سالگرد توافقنامه ۱۱ مارس (۱۹۷۰)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-11",
+      "isHoliday": false,
+      "event": {
+        "en": "Liberation of Erbil (Hawler) City",
+        "ku": "ڕزگارکردنی شارەکەی هەولێر",
+        "ar": "تحرير مدينة أربيل (هولير)",
+        "fa": "آزادسازی شهر اربیل (هولیر)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-14",
+      "isHoliday": true,
+      "event": {
+        "en": "Birthday of Mala Mustafa Barzani",
+        "ku": "ڕۆژی لە دایکبوونی ملا مستەفا بارزانی",
+        "ar": "ذكرى ميلاد ملا مصطفى بارزاني",
+        "fa": "سالروز تولد ملا مصطفی بارزانی"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-14",
+      "isHoliday": false,
+      "event": {
+        "en": "Liberation of Duhok City",
+        "ku": "ڕزگارکردنی شارەکەی دهوک",
+        "ar": "تحرير مدينة دهوك",
+        "fa": "آزادسازی شهر دهوک"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-16",
+      "isHoliday": false,
+      "event": {
+        "en": "Halabja Day",
+        "ku": "ڕۆژی حەڵەبجە",
+        "ar": "يوم حلبجة",
+        "fa": "روز حلبجه"
+      },
+      "note": {
+        "en": "Commemoration of the chemical weapons bombardment on the city of Halabja",
+        "ku": "یادکردنی تەقەدانی سلاحە کیمیاویەکان لە شارەکەی حەڵەبجە",
+        "ar": "إحياء ذكرى القصف بالأسلحة الكيميائية على مدينة حلبجة",
+        "fa": "یادبود بمباران با سلاح‌های شیمیایی در شهر حلبجه"
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-21",
+      "isHoliday": true,
+      "event": {
+        "en": "Liberation of Kirkuk City",
+        "ku": "ڕزگارکردنی شارەکەی کرکوک",
+        "ar": "تحرير مدينة كركوك",
+        "fa": "آزادسازی شهر کرکوک"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-21",
+      "isHoliday": true,
+      "event": {
+        "en": "Nawroz Kurdish New Year",
+        "ku": "نەورۆز، ساڵی نوێی کوردی",
+        "ar": "نوروز، السنة الكردية الجديدة",
+        "fa": "نوروز، سال نو کردی"
+      },
+      "note": {
+        "en": "Traditional Kurdish celebration of spring and the new year.",
+        "ku": "جەژنی نەریتی کوردیی بەهار و ساڵی نوێ.",
+        "ar": "الاحتفال الكردي التقليدي بالربيع والسنة الجديدة.",
+        "fa": "جشن سنتی کردیِ بهار و سال نو."
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-22",
+      "isHoliday": true,
+      "event": {
+        "en": "Nawroz Kurdish New Year",
+        "ku": "نەورۆز، ساڵی نوێی کوردی",
+        "ar": "نوروز، السنة الكردية الجديدة",
+        "fa": "نوروز، سال نو کردی"
+      },
+      "note": {
+        "en": "Traditional Kurdish celebration of spring and the new year.",
+        "ku": "جەژنی نەریتی کوردیی بەهار و ساڵی نوێ.",
+        "ar": "الاحتفال الكردي التقليدي بالربيع والسنة الجديدة.",
+        "fa": "جشن سنتی کردیِ بهار و سال نو."
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-03-23",
+      "isHoliday": true,
+      "event": {
+        "en": "Nawroz Kurdish New Year",
+        "ku": "نەورۆز، ساڵی نوێی کوردی",
+        "ar": "نوروز، السنة الكردية الجديدة",
+        "fa": "نوروز، سال نو کردی"
+      },
+      "note": {
+        "en": "Traditional Kurdish celebration of spring and the new year.",
+        "ku": "جەژنی نەریتی کوردیی بەهار و ساڵی نوێ.",
+        "ar": "الاحتفال الكردي التقليدي بالربيع والسنة الجديدة.",
+        "fa": "جشن سنتی کردیِ بهار و سال نو."
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-01",
+      "isHoliday": true,
+      "event": {
+        "en": "Assyrian New Year (Akito)",
+        "ku": "ساڵی نوێی ئەسووری (ئەکیتۆ)",
+        "ar": "رأس السنة الآشورية (أكيتو)",
+        "fa": "سال نو آشوری (آکیتو)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-09",
+      "isHoliday": true,
+      "event": {
+        "en": "Baghdad Liberation Day (Fall of Saddam Hussein's regime)",
+        "ku": "ڕۆژی ڕزگارکردنی بەغداد (کەوتنی ڕژێمی سەدام حوسێن)",
+        "ar": "يوم تحرير بغداد (سقوط نظام صدام حسين)",
+        "fa": "روز آزادسازی بغداد (سقوط رژیم صدام حسین)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-14",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Anfal Genocide against the Garmians (Chamchamal and Kalar)",
+        "ku": "بەیادگێڕانی جەنوای ئەنفال بەسەر گەرمیان (چەمچەماڵ و کەلار)",
+        "ar": "إحياء ذكرى إبادة أنفال ضد الجرميانيين (شمشمال وكالار)",
+        "fa": "یادبود نسل‌کشی آنفال علیه گرمیان (چمچمال و کالار)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-16",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Chemical Attack on Balisan, Environment Day",
+        "ku": "بەیادگێڕانی هێرشی کیمیاوی لەسەر بەلیسان، ڕۆژی ژینگە",
+        "ar": "إحياء ذكرى الهجوم الكيميائي على باليسان، يوم البيئة",
+        "fa": "یادبود حمله شیمیایی به بالیسان، روز محیط زیست"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-22",
+      "isHoliday": false,
+      "event": {
+        "en": "Kurdish Journalism Day",
+        "ku": "ڕۆژی ڕۆژنامەوانیی کوردی",
+        "ar": "يوم الصحافة الكردية",
+        "fa": "روز روزنامه‌نگاری کردی"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-04-24",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of the Bombardment of Qaladze",
+        "ku": "بەیادگێڕانی قصفی قەلادزە",
+        "ar": "إحياء ذكرى قصف قلدزة",
+        "fa": "یادبود قصف قلادزه"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-05-01",
+      "isHoliday": true,
+      "event": {
+        "en": "International Labour Day",
+        "ku": "ڕۆژی نێودەوڵەتی کرێکاران",
+        "ar": "يوم العمال الدولي",
+        "fa": "روز جهانی کارگر"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-07-14",
+      "isHoliday": true,
+      "event": {
+        "en": "Revolution Day, 1958",
+        "ku": "ڕۆژی شۆڕش، ١٩٥٨",
+        "ar": "يوم الثورة، 1958",
+        "fa": "روز انقلاب، ۱۹۵۸"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-07-31",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Anfal Genocide against the Barzanis",
+        "ku": "بەیادگێڕانی جەنوای ئەنفال بەسەر بارزانییەکان",
+        "ar": "إحياء ذكرى إبادة أنفال ضد البارزانيين",
+        "fa": "یادبود نسل‌کشی آنفال علیه بارزانی‌ها"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-08-03",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of the Yazidis' Genocide",
+        "ku": "بەیادگێڕانی جەنوکوژی ئێزیدییەکان",
+        "ar": "إحياء ذكرى إبادة الإيزيديين",
+        "fa": "یادبود نسل‌کشی ایزدیان"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-08-07",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Assyrian Martyrs",
+        "ku": "بەیادگێڕانی شەهیدانی ئەسووری",
+        "ar": "إحياء ذكرى شهداء الآشوريين",
+        "fa": "یادبود شهیدان آشوری"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-08-25",
+      "isHoliday": false,
+      "event": {
+        "en": "Commemoration of Anfal Genocide against the Badinans",
+        "ku": "بەیادگێڕانی جەنوای ئەنفال بەسەر بادینان",
+        "ar": "إحياء ذكرى إبادة أنفال ضد البادينانيين",
+        "fa": "یادبود نسل‌کشی آنفال علیه بادینان"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-11-17",
+      "isHoliday": false,
+      "event": {
+        "en": "Turkmen's Culture and Language Day",
+        "ku": "ڕۆژی کلتووری و زمانی تورکمن",
+        "ar": "يوم الثقافة واللغة التركمانية",
+        "fa": "روز فرهنگ و زبان ترکمن"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-12-17",
+      "isHoliday": false,
+      "event": {
+        "en": "Kurdistan Flag Day",
+        "ku": "ڕۆژی ئاڵای کوردستان",
+        "ar": "يوم علم كردستان",
+        "fa": "روز پرچم کردستان"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
+    },
+    {
+      "date": "2027-12-25",
+      "isHoliday": true,
+      "event": {
+        "en": "Christmas Day, Birthday of Jesus Christ (PBUH)",
+        "ku": "ڕۆژی کریسمەس، ڕۆژی لە دایکبوونی عیسای مەسیح (د.خ)",
+        "ar": "عيد الميلاد، ذكرى ميلاد السيد المسيح (ع)",
+        "fa": "روز کریسمس، سالروز تولد حضرت عیسی (ع)"
+      },
+      "note": {
+        "en": "",
+        "ku": "",
+        "ar": "",
+        "fa": ""
+      },
+      "quote": {
+        "celebrity": "",
+        "quote": {
+          "en": "",
+          "ku": "",
+          "ar": "",
+          "fa": ""
+        }
+      }
     }
   ]
 }

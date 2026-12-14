@@ -1,6 +1,7 @@
 import React from 'react';
 import { getTranslations } from 'next-intl/server';
 import { getKurdishDate } from '@/lib/getKurdishDate';
+import { formatRegionDate } from '@/lib/utils';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import Navigation from "@/app/components/Navigation";
 import { Calendar } from 'lucide-react';
@@ -140,9 +141,7 @@ export default async function TimePage({
                     <div className={`font-medium ${holidayInfo.isHoliday ? 'text-red-500 dark:text-red-400' : ''}`}>
                       {region.timezone === 'Asia/Tehran' 
                         ? (locale === 'ku' ? getKurdishDate(new Date()).kurdishDate : getKurdishDate(new Date()).kurdishDateLatin)
-                        : locale === 'ku' 
-                          ? `${new Date().getDate()}ی ئازاری ${new Date().getFullYear()}`
-                          : `${new Date().getDate()} Azar ${new Date().getFullYear()}`
+                        : formatRegionDate(today, locale, region.timezone)
                       }
                     </div>
                     {holidayInfo.isHoliday && (
