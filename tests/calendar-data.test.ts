@@ -10,7 +10,7 @@ describe('2027 events', () => {
   const next = holidays.filter((entry) => entry.date.startsWith('2027-'));
 
   it('has the fixed date events', () => {
-    expect(next).toHaveLength(21);
+    expect(next).toHaveLength(33);
     expect(next.filter((entry) => entry.event.en === 'Nawroz Kurdish New Year').map((entry) => entry.date))
       .toEqual(['2027-03-21', '2027-03-22', '2027-03-23']);
   });
